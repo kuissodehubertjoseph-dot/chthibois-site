@@ -1,32 +1,29 @@
 /* ==========================================================================
-   Chthibois — feuille de style principale
-   Palette officielle chthibois.fr : orange #F39420 / orange vif #EF7F33 /
-   secondaire #343434 / texte #666666 / off-white #F9F9F9 / dark #101010 /
-   header #FFBC7D / footer #353535
+   Feuille de style principale — palette « Forêt & Chêne »
    ========================================================================== */
 
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&display=swap');
 
 :root{
-  --bark: #343434;
-  --bark-dark: #1F1F21;
-  --ember: #F39420;
-  --ember-dark: #EF7F33;
-  --forest: #101010;
-  --forest-light: #343434;
-  --cream: #F9F9F9;
-  --cream-2: #EDF3F8;
-  --cream-3: #F4F9F0;
-  --paper: #FFFFFF;
-  --ink: #666666;
-  --ink-soft: #666666;
-  --gold: #F39420;
-  --line: #e5e5e5;
-  --header-bg: #FFBC7D;
-  --footer-bg: #000000;
+  --bark: #3B2A1E;
+  --bark-dark: #1F3A2B;
+  --ember: #A9632B;
+  --ember-dark: #8A4E1F;
+  --forest: #2F5233;
+  --forest-light: #4F7A52;
+  --cream: #EDE9DA;
+  --cream-2: #E8EBDA;
+  --cream-3: #EEF3E4;
+  --paper: #F6F3EA;
+  --ink: #3F463F;
+  --ink-soft: #55605A;
+  --gold: #D9A35F;
+  --line: #DDD8C8;
+  --header-bg: #1F3A2B;
+  --footer-bg: #3B2A1E;
   --radius: 10px;
-  --shadow-sm: 0 2px 8px rgba(36,26,18,.08);
-  --shadow-md: 0 10px 30px rgba(36,26,18,.14);
+  --shadow-sm: 0 2px 8px rgba(31,58,43,.08);
+  --shadow-md: 0 10px 30px rgba(31,58,43,.14);
   --font-head: 'Fraunces', Georgia, 'Times New Roman', serif;
   --font-body: 'Work Sans', 'Segoe UI', Arial, sans-serif;
 }
@@ -50,8 +47,8 @@ body{
 
 img{ max-width:100%; display:block; }
 
-a{ color: var(--ember); text-decoration: none; }
-a:hover{ color: var(--ember-dark); }
+a{ color: var(--ember-dark); text-decoration: none; }
+a:hover{ color: #6B3B16; }
 
 h1,h2,h3,h4{
   font-family: var(--font-head);
@@ -114,7 +111,7 @@ p{ margin: 0 0 1em; }
 }
 .site-header::before{
   content:""; position:absolute; inset:0; z-index:-1;
-  background: color-mix(in srgb, var(--header-bg) 78%, transparent);
+  background: color-mix(in srgb, var(--header-bg) 96%, transparent);
   -webkit-backdrop-filter: blur(14px) saturate(140%);
   backdrop-filter: blur(14px) saturate(140%);
   transition: background-color .25s ease;
@@ -124,7 +121,7 @@ p{ margin: 0 0 1em; }
   border-bottom-color: rgba(255,255,255,.4);
 }
 .site-header.is-scrolled::before{
-  background: color-mix(in srgb, var(--header-bg) 88%, transparent);
+  background: color-mix(in srgb, var(--header-bg) 98%, transparent);
 }
 .header-inner{ display:flex; align-items:center; justify-content:space-between; padding: 14px 24px; gap: 1rem; max-width: 1320px; }
 .brand{ display:flex; align-items:center; gap:.7rem; font-family: var(--font-head); font-weight:700; font-size:1.4rem; color: var(--bark-dark); }
@@ -276,7 +273,7 @@ p{ margin: 0 0 1em; }
 .nord-section .hero-media{ aspect-ratio: 16/9; }
 
 /* ---------- Pellets banner (full-bleed orange) ---------- */
-.pellets-banner{ background: var(--ember); padding: 64px 0; }
+.pellets-banner{ background: var(--forest); padding: 64px 0; }
 .pellets-banner h2{ color:#fff; font-size: clamp(1.6rem, 3vw, 2.3rem); line-height:1.2; }
 .pellets-banner p{ color:#fff; opacity:.92; }
 .pellets-banner .hero-media{ aspect-ratio: 3/4; box-shadow:none; border-radius:0; background:none; max-height: 480px; }
@@ -323,7 +320,7 @@ p{ margin: 0 0 1em; }
   border:0; pointer-events:none;
 }
 .hero.hero--video .hero-overlay{
-  position:absolute; inset:0; z-index:1; background:rgba(16,16,16,.55);
+  position:absolute; inset:0; z-index:1; background:rgba(18,36,26,.55);
 }
 .hero.hero--video .container{ position:relative; z-index:2; }
 .hero.hero--video h1{ color:#fff; }
@@ -360,7 +357,7 @@ p{ margin: 0 0 1em; }
   background: rgba(255,255,255,.28); backdrop-filter: blur(2px); z-index:1;
 }
 .cat-card .cat-overlay{
-  position:absolute; inset:0; background: linear-gradient(180deg, rgba(16,10,6,0) 45%, rgba(16,10,6,.85) 100%);
+  position:absolute; inset:0; background: linear-gradient(180deg, rgba(18,30,20,0) 45%, rgba(18,30,20,.85) 100%);
   display:flex; flex-direction:column; justify-content:flex-end; padding: 1.2rem;
 }
 .cat-card .eyebrow{ display:inline-flex; align-items:center; gap:.4em; color:#fff; opacity:.85; text-transform:uppercase; letter-spacing:.08em; font-size:.7rem; font-weight:700; }
@@ -378,7 +375,7 @@ p{ margin: 0 0 1em; }
 
 /* ---------- RSE banner card ---------- */
 .rse-banner{
-  background:#3B7A42; border-radius: calc(var(--radius) + 4px); color:#fff;
+  background:#4F7A52; border-radius: calc(var(--radius) + 4px); color:#fff;
   padding: 1.6rem 2rem; display:flex; align-items:center; justify-content:space-between; gap:1.6rem; flex-wrap:wrap;
 }
 .rse-banner-text h3{ color:#fff; margin:0 0 .3rem; font-size:1.15rem; }
@@ -418,7 +415,7 @@ p{ margin: 0 0 1em; }
 .product-grid--flat .product-card:hover .product-thumb img{ transform: scale(1.04); }
 .product-grid--flat .product-body{ padding: 1.1rem 0 0; align-items:center; text-align:center; }
 .product-grid--flat .product-body h3{ font-size:1.05rem; font-weight:700; color: var(--ink); }
-.product-grid--flat .product-price{ color:#E8580A; font-size:1.2rem; font-family: var(--font-head); }
+.product-grid--flat .product-price{ color: var(--ember-dark); font-size:1.2rem; font-family: var(--font-head); }
 .product-grid--flat .product-price .from{ font-family: var(--font-body); }
 .product-grid--flat .product-card .btn-product{ margin-top:.3rem; width:auto; }
 
@@ -431,7 +428,7 @@ p{ margin: 0 0 1em; }
 
 .size-pills{ display:flex; gap:.9rem; }
 .size-pill{
-  display:inline-block; background:#eceef0; color:#4a4a4a; font-size:.72rem; font-weight:700;
+  display:inline-block; background:#E4EBD8; color:#1F3A2B; font-size:.72rem; font-weight:700;
   padding:.3em .9em; border-radius:6px; text-decoration:none; transition: background-color .2s ease, color .2s ease;
 }
 .size-pill:hover{ background: var(--ember); color:#fff; }
@@ -510,7 +507,7 @@ p{ margin: 0 0 1em; }
 
 /* Lightbox */
 .lightbox{
-  position: fixed; inset:0; background: rgba(20,14,9,.92); z-index:1000;
+  position: fixed; inset:0; background: rgba(18,30,20,.92); z-index:1000;
   display:flex; align-items:center; justify-content:center; padding: 5vh 5vw;
   opacity:0; visibility:hidden; transition: opacity .25s ease, visibility .25s ease;
 }
@@ -639,7 +636,7 @@ form.contact-form{ background:#fff; border:1px solid var(--line); border-radius:
   transition: border-color .2s ease, box-shadow .2s ease;
 }
 .form-row input:focus, .form-row textarea:focus, .form-row select:focus{
-  border-color: var(--ember); box-shadow: 0 0 0 3px rgba(184,69,31,.15); outline:none;
+  border-color: var(--ember); box-shadow: 0 0 0 3px rgba(169,99,43,.2); outline:none;
 }
 .form-row.has-error input, .form-row.has-error textarea{ border-color:#b3261e; background:#fdf3f2; }
 .form-row .error-msg{ display:none; color:#b3261e; font-size:.8rem; margin-top:.35rem; }
@@ -673,7 +670,7 @@ form.contact-form{ background:#fff; border:1px solid var(--line); border-radius:
 .form-select-group select:focus-visible{ outline: 3px solid var(--gold); outline-offset:1px; }
 .form-notice{
   margin:.5rem 0 0; padding:.6rem .8rem; border-radius:8px;
-  background:#FFF4E5; color:#8a5a00; border:1px solid #F3C98A;
+  background:#F8EFDC; color:#8a5a00; border:1px solid #E0C48F;
   font-size:.82rem; font-weight:600; display:flex; align-items:center; gap:.4em;
 }
 
@@ -696,11 +693,11 @@ form.contact-form{ background:#fff; border:1px solid var(--line); border-radius:
   font-family: var(--font-body); font-size:1rem; padding:.6em .4em;
 }
 .btn-addcart{
-  flex:1; background:#F3AD73; color: var(--bark-dark); border-radius:8px; font-weight:700;
+  flex:1; background:#C8D5B0; color: var(--bark-dark); border-radius:8px; font-weight:700;
   text-transform:uppercase; font-size:.85rem; letter-spacing:.02em; border:none; cursor:pointer;
   padding:.9em 1.2em; transition: background-color .2s ease, transform .2s ease;
 }
-.btn-addcart:hover{ background:#efa066; transform: translateY(-2px); }
+.btn-addcart:hover{ background:#B9C99C; transform: translateY(-2px); }
 .btn-addcart.btn-addcart-solid{ background: var(--ember); color:#fff; }
 .btn-addcart.btn-addcart-solid:hover{ background: var(--ember-dark); }
 @media (max-width: 640px){
@@ -734,20 +731,20 @@ form.contact-form{ background:#fff; border:1px solid var(--line); border-radius:
 .footer-social a:hover{ background: var(--ember); transform: translateY(-3px); border-color: var(--ember); }
 .newsletter-row{ display:flex; gap:.5rem; margin-top:.6rem; }
 .newsletter-row input{ flex:1; padding:.7rem .9rem; border-radius:8px; border:1px solid rgba(255,255,255,.25); background: rgba(255,255,255,.06); color:#fff; }
-.newsletter-row input::placeholder{ color: rgba(243,234,217,.6); }
+.newsletter-row input::placeholder{ color: rgba(246,243,234,.6); }
 .footer-bottom{ border-top:1px solid rgba(255,255,255,.12); padding-top: 18px; padding-bottom: 18px; font-size:.82rem; opacity:.75; display:flex; justify-content:space-between; flex-wrap:wrap; gap:.6rem; }
 
 /* ---------- Cookie banner ---------- */
 .cookie-banner{
   position:fixed; left:0; right:0; bottom:0;
-  background:#1F1F21; color:#F9F9F9;
+  background:#1F3A2B; color:#F6F3EA;
   padding:1rem 1.4rem; display:flex; gap:1rem;
   align-items:center; justify-content:space-between; flex-wrap:wrap;
   z-index:250; /* stays below the floating cart bubble (300) so it never gets hidden/unclickable */
 }
 .cookie-banner-text{ margin:0; font-size:.85rem; max-width:60ch; }
 .cookie-banner-actions{ display:flex; gap:.6rem; flex-wrap:wrap; }
-.cookie-banner-decline{ border-color:#F9F9F9; color:#F9F9F9; }
+.cookie-banner-decline{ border-color:#F6F3EA; color:#F6F3EA; }
 @media (max-width: 640px){
   .cookie-banner{ padding:1rem 1.1rem 1rem 92px; } /* reserve space so the floating cart bubble never overlaps the text/buttons */
   .cookie-banner-text{ font-size:.8rem; }
@@ -849,3 +846,20 @@ form.contact-form{ background:#fff; border:1px solid var(--line); border-radius:
 
 .hero.hero--video .btn-outline{ border-color:#fff; color:#fff; }
 .hero.hero--video .btn-outline:hover{ background:#fff; color:var(--bark-dark); }
+
+/* ---------- En-tête sombre (palette Forêt & Chêne) ---------- */
+.site-header .brand, .site-header .header-actions .icon-link{ color:#F6F3EA; }
+.site-header .brand:hover, .site-header .header-actions .icon-link:hover{ color:#C8D5B0; }
+.site-header .hamburger span{ background:#F6F3EA; }
+.site-header.is-scrolled{ border-bottom-color: rgba(200,213,176,.25); }
+@media (min-width: 1181px){
+  .main-nav > ul > li > a, .main-nav > ul > li > button.nav-toggle{ color:#F6F3EA; }
+  .main-nav > ul > li > a:hover, .main-nav > ul > li:hover > button.nav-toggle{ color:#C8D5B0; }
+}
+.section-head .eyebrow, .lv-hero .eyebrow, .team-card .role{ color: var(--ember-dark); }
+
+/* Cartes blanches placees sur une section verte : texte fonce */
+.section-forest .value-card{ color: var(--ink); }
+.section-forest .value-card h3, .section-forest .value-card strong{ color: var(--bark-dark); }
+.section-forest .value-card .num{ color: var(--ember); }
+
